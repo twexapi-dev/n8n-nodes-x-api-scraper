@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-x-api-scraper",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Data & Storage", "Marketing"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://docs.twexapi.io"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://docs.twexapi.io"
+			}
+		]
+	}
+}
