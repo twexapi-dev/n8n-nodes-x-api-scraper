@@ -16,10 +16,10 @@ Use the [TwexAPI REST API](https://docs.twexapi.io) for follower pagination or a
 
 ## Install
 
-Install `n8n-nodes-x-api-scraper` from **Settings → Community Nodes**.
+Install `@twexapi-dev/n8n-nodes-x-api-scraper` from **Settings → Community Nodes**.
 
 ```sh
-npm install n8n-nodes-x-api-scraper
+npm install @twexapi-dev/n8n-nodes-x-api-scraper
 ```
 
 ## Credentials
